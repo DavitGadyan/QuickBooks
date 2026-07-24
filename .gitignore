@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Secrets & tokens — NEVER commit these
+.env
+backend/.env
+tokens.json
+backend/tokens.json
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/node_modules/
+*.local
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Playwright / screenshots
+.playwright-mcp/
+*.png
+
+# ...but do track README screenshots
+!docs/screenshots/
+!docs/screenshots/*.png
+
+# Raw video source (embedded as GIF instead) + TS build artifacts
+*.mov
+*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
